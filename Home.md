@@ -1,1 +1,1 @@
-Welcome to the zugferdublbridge wiki!
+With horstoeko/zugferdublbridge you can convert the Factur-X/ZUGFeRD-CII-Syntax to PEPPOL UBL-Syntax and visa versa.
