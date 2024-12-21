@@ -180,7 +180,7 @@ _Returns the value of a query_
 #### Signature
 
 ```php
-public function queryAll(string $expression, ?DOMNode $contextNode = null): \XmlNodeList
+public function queryAll(string $expression, ?DOMNode $contextNode = null): void
 {
 }
 
@@ -191,10 +191,6 @@ public function queryAll(string $expression, ?DOMNode $contextNode = null): \Xml
 | :------ | :------ | :-----: | :------
 | expression | string | :x: |
 | contextNode | DOMNode | :heavy_check_mark: |
-
-#### Returns
-
-Returns a value of type __\XmlNodeList__
 
 ### whenExists
 
@@ -209,8 +205,9 @@ public function whenExists(
   string $expression,
   ?DOMNode $contextNode,
   mixed $callback,
-  mixed $callbackElse = null
-): \XmlDocumentReader {
+  mixed $callbackElse = null,
+): \XmlDocumentReader
+{
 }
 
 ```
@@ -240,8 +237,9 @@ public function whenNotExists(
   string $expression,
   ?DOMNode $contextNode,
   mixed $callback,
-  mixed $callbackElse = null
-): \XmlDocumentReader {
+  mixed $callbackElse = null,
+): \XmlDocumentReader
+{
 }
 
 ```
@@ -272,8 +270,9 @@ public function whenEquals(
   ?DOMNode $contextNode,
   mixed $values,
   mixed $callback,
-  mixed $callbackElse = null
-): \XmlDocumentReader {
+  mixed $callbackElse = null,
+): \XmlDocumentReader
+{
 }
 
 ```
@@ -305,8 +304,9 @@ public function whenNotEquals(
   ?DOMNode $contextNode,
   mixed $values,
   mixed $callback,
-  mixed $callbackElse = null
-): \XmlDocumentReader {
+  mixed $callbackElse = null,
+): \XmlDocumentReader
+{
 }
 
 ```
@@ -337,8 +337,9 @@ public function whenOneExists(
   array $expressions,
   array $contextNodes,
   mixed $callback,
-  mixed $callbackElse = null
-): \XmlDocumentReader {
+  mixed $callbackElse = null,
+): \XmlDocumentReader
+{
 }
 
 ```

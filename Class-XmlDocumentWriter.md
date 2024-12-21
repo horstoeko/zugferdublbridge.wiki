@@ -22,7 +22,7 @@ public function __construct(string $tag, string $version = '1.0', string $encodi
 
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
-| tag | string | :x: | Specify the root tag of the document
+| tag | string | :x: | <br/>Specify the root tag of the document
 | version | string | :x: |
 | encoding | string | :x: |
 
@@ -163,8 +163,9 @@ public function elementWithAttribute(
   string $tag,
   ?string $value = '',
   ?string $attributeName = '',
-  ?string $attributeValue = ''
-): \XmlDocumentWriter {
+  ?string $attributeValue = '',
+): \XmlDocumentWriter
+{
 }
 
 ```
@@ -193,8 +194,9 @@ _Write a single element with multiple attributes_
 public function elementWithMultipleAttributes(
   string $tag,
   ?string $value = '',
-  array $attributes = []
-): \XmlDocumentWriter {
+  array $attributes = [],
+): \XmlDocumentWriter
+{
 }
 
 ```
