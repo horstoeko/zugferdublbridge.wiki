@@ -180,7 +180,7 @@ _Returns the value of a query_
 #### Signature
 
 ```php
-public function queryAll(string $expression, ?DOMNode $contextNode = null): void
+public function queryAll(string $expression, ?DOMNode $contextNode = null): \XmlNodeList
 {
 }
 
@@ -191,6 +191,10 @@ public function queryAll(string $expression, ?DOMNode $contextNode = null): void
 | :------ | :------ | :-----: | :------
 | expression | string | :x: |
 | contextNode | DOMNode | :heavy_check_mark: |
+
+#### Returns
+
+Returns a value of type __\XmlNodeList__
 
 ### whenExists
 
