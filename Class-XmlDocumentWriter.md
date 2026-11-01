@@ -39,7 +39,7 @@ _Add a namespace declaration to the root_
 #### Signature
 
 ```php
-public function addNamespace(string $namespace, string $value): \XmlDocumentWriter
+public function addNamespace(string $namespace, string $value): static
 {
 }
 
@@ -53,7 +53,7 @@ public function addNamespace(string $namespace, string $value): \XmlDocumentWrit
 
 #### Returns
 
-Returns a value of type __\XmlDocumentWriter__
+Returns a value of type __static__
 
 ### startElement
 
@@ -64,7 +64,7 @@ _Start an element_
 #### Signature
 
 ```php
-public function startElement(string $tag, string $value = ''): \XmlDocumentWriter
+public function startElement(string $tag, string $value = ''): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -89,7 +89,7 @@ _End an element_
 #### Signature
 
 ```php
-public function endElement(): \XmlDocumentWriter
+public function endElement(): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -108,7 +108,7 @@ _Write a single element_
 #### Signature
 
 ```php
-public function element(string $tag, ?string $value = ''): \XmlDocumentWriter
+public function element(string $tag, ?string $value = ''): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -133,7 +133,11 @@ _Write a single element if $condition is true_
 #### Signature
 
 ```php
-public function elementIf(bool $condition, string $tag, ?string $value = ''): \XmlDocumentWriter
+public function elementIf(
+  bool $condition,
+  string $tag,
+  ?string $value = '',
+): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -164,7 +168,7 @@ public function elementWithAttribute(
   ?string $value = '',
   ?string $attributeName = '',
   ?string $attributeValue = '',
-): \XmlDocumentWriter
+): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -195,7 +199,7 @@ public function elementWithMultipleAttributes(
   string $tag,
   ?string $value = '',
   array $attributes = [],
-): \XmlDocumentWriter
+): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -221,7 +225,7 @@ _Add an attribute to latest element when value is given_
 #### Signature
 
 ```php
-public function attribute(string $name, ?string $value = null): \XmlDocumentWriter
+public function attribute(string $name, ?string $value = null): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -246,7 +250,7 @@ _Change the root of the document_
 #### Signature
 
 ```php
-public function changeRoot(string $newRoot): \XmlDocumentWriter
+public function changeRoot(string $newRoot): horstoeko\zugferdublbridge\XmlDocumentWriter
 {
 }
 
@@ -310,7 +314,7 @@ _Save XML to file_
 #### Signature
 
 ```php
-public function saveXmlFile(string $filename): int|false
+public function saveXmlFile(string $filename): false|int
 {
 }
 
@@ -323,4 +327,4 @@ public function saveXmlFile(string $filename): int|false
 
 #### Returns
 
-Returns a value of type __int|false__
+Returns a value of type __false|int__

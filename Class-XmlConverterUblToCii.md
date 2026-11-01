@@ -4,164 +4,6 @@ Class representing the converter from UBL syntax to CII syntax
 
 ## Methods
 
-### fromFile <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
-
-#### Summary
-
-_Factory: Load from XML file_
-
-#### Signature
-
-```php
-public static function fromFile(string $filename): static
-{
-}
-
-```
-#### Parameters
-
-| Name | Type | Allows Null | Description
-| :------ | :------ | :-----: | :------
-| filename | string | :x: |
-
-#### Returns
-
-Returns a value of type __static__
-
-### fromString <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
-
-#### Summary
-
-_Factory: Load from XML stream_
-
-#### Signature
-
-```php
-public static function fromString(string $xmlData): static
-{
-}
-
-```
-#### Parameters
-
-| Name | Type | Allows Null | Description
-| :------ | :------ | :-----: | :------
-| xmlData | string | :x: |
-
-#### Returns
-
-Returns a value of type __static__
-
-### loadFromXmlString
-
-#### Summary
-
-_Load source from XML string_
-
-#### Signature
-
-```php
-public function loadFromXmlString(string $source): static
-{
-}
-
-```
-#### Parameters
-
-| Name | Type | Allows Null | Description
-| :------ | :------ | :-----: | :------
-| source | string | :x: |
-
-#### Returns
-
-Returns a value of type __static__
-
-### loadFromXmlFile
-
-#### Summary
-
-_Load from XML file_
-
-#### Signature
-
-```php
-public function loadFromXmlFile(string $filename): static
-{
-}
-
-```
-#### Parameters
-
-| Name | Type | Allows Null | Description
-| :------ | :------ | :-----: | :------
-| filename | string | :x: |
-
-#### Returns
-
-Returns a value of type __static__
-
-### saveXmlString
-
-#### Summary
-
-_Save converted XML to a string containing XML data_
-
-#### Signature
-
-```php
-public function saveXmlString(): string
-{
-}
-
-```
-
-#### Returns
-
-Returns a value of type __string__
-
-### saveXmlFile
-
-#### Summary
-
-_Save converted XML to a file_
-
-#### Signature
-
-```php
-public function saveXmlFile(string $filename): int|false
-{
-}
-
-```
-#### Parameters
-
-| Name | Type | Allows Null | Description
-| :------ | :------ | :-----: | :------
-| filename | string | :x: |
-
-#### Returns
-
-Returns a value of type __int|false__
-
-### convert
-
-#### Summary
-
-_Convert_
-
-#### Signature
-
-```php
-public function convert(): static
-{
-}
-
-```
-
-#### Returns
-
-Returns a value of type __static__
-
 ### isSupportedProfile
 
 #### Summary
@@ -377,6 +219,164 @@ _Force the XRECHNUNG 3.0 profile_
 
 ```php
 public function setForceDestinationProfileXRechnung30(): static
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __static__
+
+### fromFile <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
+
+#### Summary
+
+_Factory: Load from XML file_
+
+#### Signature
+
+```php
+public static function fromFile(string $filename): static
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| filename | string | :x: |
+
+#### Returns
+
+Returns a value of type __static__
+
+### fromString <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
+
+#### Summary
+
+_Factory: Load from XML stream_
+
+#### Signature
+
+```php
+public static function fromString(string $xmlData): static
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| xmlData | string | :x: |
+
+#### Returns
+
+Returns a value of type __static__
+
+### loadFromXmlString
+
+#### Summary
+
+_Load source from XML string_
+
+#### Signature
+
+```php
+public function loadFromXmlString(string $source): static
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| source | string | :x: |
+
+#### Returns
+
+Returns a value of type __static__
+
+### loadFromXmlFile
+
+#### Summary
+
+_Load from XML file_
+
+#### Signature
+
+```php
+public function loadFromXmlFile(string $filename): static
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| filename | string | :x: |
+
+#### Returns
+
+Returns a value of type __static__
+
+### saveXmlString
+
+#### Summary
+
+_Save converted XML to a string containing XML data_
+
+#### Signature
+
+```php
+public function saveXmlString(): string
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __string__
+
+### saveXmlFile
+
+#### Summary
+
+_Save converted XML to a file_
+
+#### Signature
+
+```php
+public function saveXmlFile(string $filename): false|int
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| filename | string | :x: |
+
+#### Returns
+
+Returns a value of type __false|int__
+
+### convert
+
+#### Summary
+
+_Convert_
+
+#### Signature
+
+```php
+public function convert(): static
 {
 }
 

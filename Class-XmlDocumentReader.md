@@ -57,7 +57,7 @@ _Load from XML string_
 #### Signature
 
 ```php
-public function loadFromXmlString(string $source): \XmlDocumentReader
+public function loadFromXmlString(string $source): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -81,7 +81,7 @@ _Load from XML file_
 #### Signature
 
 ```php
-public function loadFromXmlFile(string $filename): \XmlDocumentReader
+public function loadFromXmlFile(string $filename): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -130,7 +130,7 @@ _Executes the given XPath expression._
 #### Signature
 
 ```php
-public function query(string $expression, ?DOMNode $contextNode = null): \DOMNodeList|false
+public function query(string $expression, ?DOMNode $contextNode = null)
 {
 }
 
@@ -144,7 +144,7 @@ public function query(string $expression, ?DOMNode $contextNode = null): \DOMNod
 
 #### Returns
 
-Returns a value of type __\DOMNodeList|false__
+Returns a value of type __\DOMNodeList<\DOMNode>|false__
 
 ### queryValue
 
@@ -155,7 +155,7 @@ _Returns the value of a query_
 #### Signature
 
 ```php
-public function queryValue(string $expression, ?DOMNode $contextNode = null): string|null
+public function queryValue(string $expression, ?DOMNode $contextNode = null): ?string
 {
 }
 
@@ -169,7 +169,7 @@ public function queryValue(string $expression, ?DOMNode $contextNode = null): st
 
 #### Returns
 
-Returns a value of type __string|null__
+Returns a value of type __null|string__
 
 ### queryAll
 
@@ -180,7 +180,10 @@ _Returns the value of a query_
 #### Signature
 
 ```php
-public function queryAll(string $expression, ?DOMNode $contextNode = null): \XmlNodeList
+public function queryAll(
+  string $expression,
+  ?DOMNode $contextNode = null,
+): horstoeko\zugferdublbridge\xml\XmlNodeList
 {
 }
 
@@ -210,7 +213,7 @@ public function whenExists(
   ?DOMNode $contextNode,
   mixed $callback,
   mixed $callbackElse = null,
-): \XmlDocumentReader
+): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -242,7 +245,7 @@ public function whenNotExists(
   ?DOMNode $contextNode,
   mixed $callback,
   mixed $callbackElse = null,
-): \XmlDocumentReader
+): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -275,7 +278,7 @@ public function whenEquals(
   mixed $values,
   mixed $callback,
   mixed $callbackElse = null,
-): \XmlDocumentReader
+): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -309,7 +312,7 @@ public function whenNotEquals(
   mixed $values,
   mixed $callback,
   mixed $callbackElse = null,
-): \XmlDocumentReader
+): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
@@ -342,7 +345,7 @@ public function whenOneExists(
   array $contextNodes,
   mixed $callback,
   mixed $callbackElse = null,
-): \XmlDocumentReader
+): horstoeko\zugferdublbridge\XmlDocumentReader
 {
 }
 
